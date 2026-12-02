@@ -35,6 +35,7 @@ public class Config extends AConfig {
     public static boolean madThaumaturgeMountingPatchEnabled;
     public static boolean fmEnabled, forbiddenMagicImpactClaimProtectionPatchEnabled;
     public static boolean saiEnabled, specialAIShamblingHuskBlacklistPatchEnabled;
+    public static boolean ieEnabled, crusherDoubleChestOutputPatchEnabled;
 
     public Config(FMLPreInitializationEvent event) {
         super(Thaumcraft4Patched.modName, event, "1.19");
@@ -43,7 +44,7 @@ public class Config extends AConfig {
     protected void loadConfig() {
         String mods = "Mods", mc = "Minecraft", angelica = "Angelica", mgck = "Magic-Cookies", hlc = "Harvest-Level-Config", tc4 = "Thaumcraft-4", tb = "Thaumic-Bases",
                 tx = "Thaumic-Exploration", wg = "Witching-Gadgets", fld = "Fast-Leaf-Decay", tcon = "Thaumic-Concilium", witchery = "Witchery", mt = "MineTweaker-3",
-                gravestone = "Gravestone", tt = "Thaumic-Tinkerer", th = "Thaumic-Horizons", fm = "Forbidden-Magic", sai = "Special-AI";
+                gravestone = "Gravestone", tt = "Thaumic-Tinkerer", th = "Thaumic-Horizons", fm = "Forbidden-Magic", sai = "Special-AI", ie = "Immersive-Engineering";
         comment(mods, "You can turn off bug-patches for whole mods here");
         mcEnabled = newEntry(mods, "Minecraft");
         angelicaEnabled = newEntry(mods, "Angelica");
@@ -62,6 +63,11 @@ public class Config extends AConfig {
         thEnabled = newEntry(mods, "Thaumic Horizons");
         fmEnabled = newEntry(mods, "Forbidden Magic");
         saiEnabled = newEntry(mods, "Special AI");
+        ieEnabled = newEntry(mods, "Immersive Engineering");
+
+        comment(ie, "You can disable/enable bug patches for Immersive Engineering here");
+        crusherDoubleChestOutputPatchEnabled = newEntry(ie, "CrusherDoubleChestOutput",
+                "Allows the Crusher to insert output into either half of a vanilla double chest");
 
         comment(mc, "You can disable/enable bug patches for vanilla Minecraft here");
         oakWoodenSlabBuggedRecipePatchEnabled = newEntry(mc, "OakWoodenSlab",
