@@ -36,6 +36,9 @@ An addon for Thaumcraft 4, in Minecraft 1.7.10. Bring bug patches to the mod.
   - Attached block drops. Preserves drops from attached blocks that break before the block you're mining.
   - Nether Quartz Ore. Prevents duplicate Nether Quartz Ore drops with Nether Ores mod override while keeping HLC mining requirements
 
+- **Immersive Engineering**
+  - Crusher. Fixed the output not being able to fill a double chest.
+
 - **Magic Cookies**
   - Dark Shrine fog. Fixes the opaque screen on newer Java versions and adds fog intensity and distance settings.
   - Dark Shrine generation. Caps foundation depth to prevent the Nether generator from freezing the server.
