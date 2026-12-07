@@ -36,6 +36,7 @@ public class Config extends AConfig {
     public static boolean fmEnabled, forbiddenMagicImpactClaimProtectionPatchEnabled;
     public static boolean saiEnabled, specialAIShamblingHuskBlacklistPatchEnabled;
     public static boolean ieEnabled, crusherDoubleChestOutputPatchEnabled;
+    public static boolean nodeTrackerMountedHudPatchEnabled;
 
     public Config(FMLPreInitializationEvent event) {
         super(Thaumcraft4Patched.modName, event, "1.19");
@@ -64,6 +65,8 @@ public class Config extends AConfig {
         fmEnabled = newEntry(mods, "Forbidden Magic");
         saiEnabled = newEntry(mods, "Special AI");
         ieEnabled = newEntry(mods, "Immersive Engineering");
+        nodeTrackerMountedHudPatchEnabled = newEntry("Thaumcraft-Node-Tracker", "MountedHUD",
+                "Keeps the node tracking HUD visible while riding a horse");
 
         comment(ie, "You can disable/enable bug patches for Immersive Engineering here");
         crusherDoubleChestOutputPatchEnabled = newEntry(ie, "CrusherDoubleChestOutput",
