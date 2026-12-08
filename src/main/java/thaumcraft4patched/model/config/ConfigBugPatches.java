@@ -34,6 +34,10 @@ import static thaumcraft4patched.config.Config.*;
 public class ConfigBugPatches {
 
     public static void init(FMLPostInitializationEvent post) {
+        if (isModLoaded(saiEnabled, "SpecialAI") && specialAITamedHorsePatchEnabled) {
+            MinecraftForge.EVENT_BUS.register(new thaumcraft4patched.model.patch.SpecialAITamedHorsePatch());
+            logger.info("Loaded Special AI tamed horse non-aggression patch.");
+        }
         if (mcEnabled) {
             if (oakWoodenSlabBuggedRecipePatchEnabled) patchWoodenSlabBuggedRecipes();
         }

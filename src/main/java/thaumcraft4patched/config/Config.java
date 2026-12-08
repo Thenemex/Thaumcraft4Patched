@@ -35,6 +35,7 @@ public class Config extends AConfig {
     public static boolean madThaumaturgeMountingPatchEnabled;
     public static boolean fmEnabled, forbiddenMagicImpactClaimProtectionPatchEnabled;
     public static boolean saiEnabled, specialAIShamblingHuskBlacklistPatchEnabled;
+    public static boolean specialAITamedHorsePatchEnabled;
     public static boolean ieEnabled, crusherDoubleChestOutputPatchEnabled;
     public static boolean nodeTrackerMountedHudPatchEnabled;
 
@@ -183,6 +184,8 @@ public class Config extends AConfig {
                 "Makes Impact 3x3 Chameleon tool mining respect Forge block-break protection events for every extra block");
 
         comment(sai, "You can disable/enable compatibility patches for Special AI here");
+        specialAITamedHorsePatchEnabled = newEntry(sai, "TamedHorseNonAggression",
+                "Prevents tamed horses with Special AI attack tasks from targeting and attacking other entities");
         specialAIShamblingHuskBlacklistPatchEnabled = newEntry(sai, "ShamblingHuskBlacklist",
                 "Prevents Special AI from applying extra behaviours to Thaumcraft Shambling Husks");
 
