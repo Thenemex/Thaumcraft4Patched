@@ -58,6 +58,9 @@ An addon for Thaumcraft 4, in Minecraft 1.7.10. Bring bug patches to the mod.
   - Shambling Husk drops. Restores guaranteed equipment drops when a husk dies.
   - Thaumonomicon lighting. Fixes dark 3D item models on recipe pages.
 
+- **Thaumcraft Node Tracker**
+  - Horses. The node compass / HUD used to disappear when riding a horse.
+
 - **Thaumic Bases**
   - Entity Deconstructor. Prevents a crash from casting a non-player entity to a server player.
   - Thaumium Bracelet. Adds its missing Thaumium research prerequisite.
