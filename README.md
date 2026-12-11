@@ -48,6 +48,7 @@ An addon for Thaumcraft 4, in Minecraft 1.7.10. Bring bug patches to the mod.
   - Command rollback. Prevents a crash when switching between singleplayer and multiplayer.
 
 - **Special AI**
+  - Horses. Prevents horses to become agressive once tamed.
   - Shambling Husks. Stops Special AI from adding its extra behaviors to them.
 
 - **Thaumcraft 4**
